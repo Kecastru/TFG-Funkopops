@@ -82,4 +82,3 @@ Antes de comenzar, asegúrate de tener instalados en tu sistema:
   ```bash
   docker compose down -v
   ```
-       - docker compose down -v<br>
