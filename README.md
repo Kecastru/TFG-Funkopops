@@ -82,6 +82,5 @@ Antes de comenzar, asegúrate de tener instalados en tu sistema:
   ```bash
   docker compose down -v
   ```
-
      - Si quieres eliminar los contenedores junto con los volúmenes y datos almacenados:<br>
        - docker compose down -v<br>
