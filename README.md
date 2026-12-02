@@ -1,7 +1,6 @@
 # Funko Pops Collection
 
-Aplicación web *full-stack* diseñada para que los coleccionistas de Funko Pops puedan organizar su inventario personal, gestionar sus listas de deseos (*wishlists*) y compartir su perfil público con otros usuarios.
-
+Aplicación web *full-stack* diseñada para que los coleccionistas de Funko Pops puedan guardar sus colecciones , gestionar sus listas de deseos (*wishlists*) y poder ver otras colecciones de otros usuarios.
 
 ## ✨ Funcionalidades principales
 
