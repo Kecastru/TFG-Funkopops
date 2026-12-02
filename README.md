@@ -6,7 +6,6 @@ Aplicación web *full-stack* diseñada para que los coleccionistas de Funko Pops
 ## ✨ Funcionalidades principales
 
 * **Gestión de colección personal:** Añadir, editar y eliminar figuras del inventario propio.
-* **Catálogo y búsqueda:** Exploración de figuras con filtrado rápido.
 * **Perfil social:** Visualización pública de las colecciones de otros coleccionistas.
 * **Sistema de autenticación:** Registro, inicio de sesión y gestión segura de sesiones en PHP.
 
